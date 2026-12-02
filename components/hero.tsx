@@ -9,17 +9,17 @@ export function Hero() {
     <section className="min-h-screen max-w-6xl mx-auto flex flex-col justify-center pt-20 px-6">
       <div className="max-w-6xl mx-auto w-full">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-center gap-12 lg:gap-20">
-          
+
           {/* Right Side: Image Framework */}
           <div className="flex-shrink-0 order-1 lg:order-2 mx-auto lg:mx-0">
-            <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-2xl overflow-hidden border-2 border-primary/30 bg-secondary/50 shadow-xl">
+            <div className="relative w-72 h-96 md:w-96 md:h-[32rem] lg:w-[448px] lg:h-[560px] rounded-2xl overflow-hidden border-2 border-primary/30 bg-secondary/50 shadow-xl">
               <Image
-                src="/portfolio-image.png"
+                src="/portfolio-image.jpg"
                 alt="Eshel Nagar Portfolio Image"
                 fill
                 priority
-                sizes="(max-width: 768px) 256px, (max-width: 1024px) 320px, 384px"
-                className="object-cover object-center"
+                sizes="(max-width: 768px) 288px, (max-width: 1024px) 384px, 448px"
+                className="object-cover object-[50%_12%]"
               />
             </div>
           </div>

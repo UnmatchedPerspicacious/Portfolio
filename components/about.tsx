@@ -17,7 +17,7 @@ export function About() {
         {/* Paragraph Blocks */}
         <div className="space-y-6 text-muted-foreground leading-relaxed">
           <p className="text-lg md:text-xl">
-            I&apos;m a <span className="text-primary font-semibold">serial founder</span> at 18, driven by an
+            I&apos;m a <span className="text-primary font-semibold">serial founder</span> at 19, driven by an
             insatiable curiosity for technology and a passion for building
             products that solve real problems.
           </p>
