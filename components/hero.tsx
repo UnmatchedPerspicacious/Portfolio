@@ -38,7 +38,7 @@ export function Hero() {
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl mb-8">
-              18-year-old entrepreneur building products that matter. Passionate
+              19-year-old entrepreneur building products that matter. Passionate
               about technology, startups, and creating impact at scale. Turning
               ideas into reality, one venture at a time.
             </p>

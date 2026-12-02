@@ -8,7 +8,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: 'Eshel Nagar | Serial Founder',
-  description: 'Portfolio of Eshel Nagar - 18-year-old serial founder building the future',
+  description: 'Portfolio of Eshel Nagar - 19-year-old serial founder building the future',
   generator: 'v0.app',
   icons: {
     icon: [
